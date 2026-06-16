@@ -1,0 +1,97 @@
+{
+  "project_info": {
+    "project_number": "364640191052",
+    "project_id": "planning-with-ai-f8bfd",
+    "storage_bucket": "planning-with-ai-f8bfd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364640191052:android:be6bbd182b6afe756c6ae9",
+        "android_client_info": {
+          "package_name": "com.tamjeed.WatchtoEarn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "364640191052-opu5r0lcslos76vdde2v28dduj2hdqt5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7O3WvGEqgbgEkJ5wi8I_WUG8qI-DY2o8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "364640191052-opu5r0lcslos76vdde2v28dduj2hdqt5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364640191052:android:f875589ffd1da5c26c6ae9",
+        "android_client_info": {
+          "package_name": "com.tamjeed.watchtoearn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "364640191052-opu5r0lcslos76vdde2v28dduj2hdqt5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7O3WvGEqgbgEkJ5wi8I_WUG8qI-DY2o8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "364640191052-opu5r0lcslos76vdde2v28dduj2hdqt5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364640191052:android:8f0f3ba3407031f26c6ae9",
+        "android_client_info": {
+          "package_name": "com.tamjeed.wte786"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "364640191052-opu5r0lcslos76vdde2v28dduj2hdqt5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7O3WvGEqgbgEkJ5wi8I_WUG8qI-DY2o8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "364640191052-opu5r0lcslos76vdde2v28dduj2hdqt5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
